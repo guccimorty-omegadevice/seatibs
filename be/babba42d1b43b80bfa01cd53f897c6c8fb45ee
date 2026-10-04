@@ -1,0 +1,19 @@
+wrangler.jsonc
+  s_6c180d312a0484::t_39a48a6e22fc9c 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "bebabba42d1b43b80bfa01cd53f897c6c8fb45ee",
+  "prompts": {},
+  "sessions": {
+    "s_6c180d312a0484": {
+      "agent_id": {
+        "tool": "devin",
+        "id": "s_6c180d312a0484",
+        "model": "unknown"
+      },
+      "human_author": "davideg <davideg@cloudflare.com>"
+    }
+  }
+}
