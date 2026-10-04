@@ -1,0 +1,12 @@
+{
+  "name": "cas-project-tibs-sea",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "4.147.0"
+  }
+}
