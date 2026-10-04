@@ -1,0 +1,39 @@
+.gitignore
+  s_f70933bcb6d715::t_8f3081b4ce8ea7 1-4
+public/aboutTIBS.html
+  s_f70933bcb6d715::t_92954efefc445b 1-32
+public/index.html
+  s_f70933bcb6d715::t_c32df975d7ae55 1-33
+public/styles.css
+  s_f70933bcb6d715::t_01a9e3e3a1ad7a 1-136
+wrangler.jsonc
+  s_f70933bcb6d715::t_7f0f444e5a8df5 1-8
+package-lock.json
+  s_c36457d1ef6107::t_13823f29e3ffa5 1-1590
+package.json
+  s_c36457d1ef6107::t_9e6507d9293de2 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "cde1e917c2b1317d32218e3d7693973adcc30246",
+  "prompts": {},
+  "sessions": {
+    "s_c36457d1ef6107": {
+      "agent_id": {
+        "tool": "devin",
+        "id": "s_c36457d1ef6107",
+        "model": "unknown"
+      },
+      "human_author": "davideg <davideg@cloudflare.com>"
+    },
+    "s_f70933bcb6d715": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "small-wheel",
+        "model": "unknown"
+      },
+      "human_author": "davideg <davideg@cloudflare.com>"
+    }
+  }
+}
