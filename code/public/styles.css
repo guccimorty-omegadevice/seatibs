@@ -180,11 +180,12 @@ h1 {
   white-space: nowrap;
 }
 
-.home-menu span {
+.home-menu a {
   padding: 0 clamp(16px, 3.2vw, 42px);
+  text-decoration: none;
 }
 
-.home-menu span + span {
+.home-menu a + a {
   border-left: 1px solid #777;
 }
 
@@ -290,7 +291,7 @@ h1 {
   }
 
   .home-menu { font-size: clamp(13px, 3.4vw, 18px); }
-  .home-menu span { padding: 0 clamp(8px, 2.5vw, 18px); }
+  .home-menu a { padding: 0 clamp(8px, 2.5vw, 18px); }
 
   .home-content {
     width: 100%;
